@@ -1,0 +1,408 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --gold-primary: #d4af37;
+    --gold-antique: #c5a059;
+    --gold-muted: #997d44;
+    --sandstone-deep: #1a140f;
+    --burgundy-deep: #1f0b10;
+  }
+
+  body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: #080605;
+    color: #f5ebd7;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100dvh;
+    width: 100vw;
+  }
+}
+
+.font-rozha {
+  font-family: 'Rozha One', 'Noto Serif Devanagari', serif;
+}
+
+.font-devanagari {
+  font-family: 'Noto Serif Devanagari', serif;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-cinzel-dec {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+}
+
+.font-yatra {
+  font-family: 'Yatra One', 'Rozha One', 'Noto Serif Devanagari', serif;
+}
+
+.font-calligraphy-devanagari {
+  font-family: 'Tillana', 'Kalam', 'Rozha One', 'Noto Serif Devanagari', serif;
+  letter-spacing: 0.03em;
+}
+
+.font-calligraphy-urdu {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Serif Devanagari', serif;
+  line-height: 2.2;
+  letter-spacing: 0.01em;
+}
+
+.font-calligraphy-script {
+  font-family: 'Great Vibes', 'Alex Brush', cursive;
+}
+
+.font-calligraphy-hand {
+  font-family: 'Kalam', 'Noto Serif Devanagari', cursive;
+}
+
+.font-artistic-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-feature-settings: "liga" 1, "dlig" 1, "kern" 1, "calt" 1;
+}
+
+/* Glassmorphism Luxury Styling */
+.mehfil-glass {
+  background: rgba(12, 10, 9, 0.72);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(197, 160, 89, 0.22);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8),
+              inset 0 1px 0 rgba(255, 235, 180, 0.1);
+}
+
+.mehfil-glass-subtle {
+  background: rgba(18, 14, 12, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(197, 160, 89, 0.15);
+}
+
+/* Glowing Font & Artistic Typography Animations */
+@keyframes textCandlePulse {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(255, 215, 125, 0.55),
+                 0 0 22px rgba(212, 175, 55, 0.38),
+                 0 0 45px rgba(180, 115, 25, 0.22);
+  }
+  35% {
+    text-shadow: 0 0 14px rgba(255, 225, 145, 0.75),
+                 0 0 28px rgba(230, 190, 75, 0.5),
+                 0 0 55px rgba(205, 135, 35, 0.32);
+  }
+  70% {
+    text-shadow: 0 0 8px rgba(255, 205, 110, 0.45),
+                 0 0 18px rgba(200, 160, 45, 0.3),
+                 0 0 38px rgba(160, 95, 20, 0.18);
+  }
+}
+
+@keyframes artisticTitleBreathing {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(255, 215, 120, 0.35)) drop-shadow(0 0 22px rgba(197, 160, 89, 0.25));
+  }
+  50% {
+    filter: drop-shadow(0 0 14px rgba(255, 225, 150, 0.55)) drop-shadow(0 0 35px rgba(220, 175, 90, 0.4));
+  }
+}
+
+.gold-glow {
+  text-shadow: 0 0 12px rgba(255, 215, 125, 0.55),
+               0 0 25px rgba(212, 175, 55, 0.35),
+               0 0 40px rgba(180, 120, 30, 0.2);
+}
+
+.gold-glow-subtle {
+  text-shadow: 0 0 8px rgba(255, 215, 125, 0.4),
+               0 0 16px rgba(212, 175, 55, 0.22);
+}
+
+.gold-glow-intense {
+  text-shadow: 0 0 14px rgba(255, 225, 140, 0.8),
+               0 0 28px rgba(212, 175, 55, 0.55),
+               0 0 50px rgba(240, 170, 50, 0.35);
+}
+
+.artistic-title-glow {
+  animation: textCandlePulse 7s ease-in-out infinite;
+}
+
+.artistic-filter-glow {
+  animation: artisticTitleBreathing 8s ease-in-out infinite;
+}
+
+.artistic-couplet-glow {
+  text-shadow: 0 0 10px rgba(255, 220, 130, 0.45),
+               0 0 22px rgba(212, 175, 55, 0.25);
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+.artistic-gold-gradient {
+  background: linear-gradient(135deg, #fff7e6 0%, #ecd18e 35%, #c5a059 70%, #dfbe73 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subtle Candle/Chandelier Flicker & Ambient Lighting Keyframes */
+@keyframes chandelierGlow1 {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1) translate(0, 0);
+  }
+  30% {
+    opacity: 0.88;
+    transform: scale(1.025) translate(1px, -1px);
+  }
+  60% {
+    opacity: 0.65;
+    transform: scale(0.98) translate(-1px, 0px);
+  }
+  85% {
+    opacity: 0.82;
+    transform: scale(1.015) translate(0px, 1px);
+  }
+}
+
+@keyframes chandelierGlow2 {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.99) translate(0, 0);
+  }
+  25% {
+    opacity: 0.82;
+    transform: scale(1.03) translate(-1px, 1px);
+  }
+  55% {
+    opacity: 0.7;
+    transform: scale(0.97) translate(1px, 0);
+  }
+  80% {
+    opacity: 0.86;
+    transform: scale(1.02) translate(0, -1px);
+  }
+}
+
+@keyframes chandelierGlow3 {
+  0%, 100% {
+    opacity: 0.68;
+    transform: scale(1);
+  }
+  35% {
+    opacity: 0.85;
+    transform: scale(1.02);
+  }
+  70% {
+    opacity: 0.6;
+    transform: scale(0.98);
+  }
+}
+
+@keyframes diyaFlicker1 {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  20% {
+    opacity: 0.82;
+    transform: scale(1.04) translateY(-1px);
+  }
+  40% {
+    opacity: 0.55;
+    transform: scale(0.97);
+  }
+  65% {
+    opacity: 0.88;
+    transform: scale(1.03) translateY(-0.5px);
+  }
+  85% {
+    opacity: 0.68;
+    transform: scale(0.99);
+  }
+}
+
+@keyframes diyaFlicker2 {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.98);
+  }
+  30% {
+    opacity: 0.9;
+    transform: scale(1.05) translateY(-1px);
+  }
+  50% {
+    opacity: 0.58;
+    transform: scale(0.96);
+  }
+  75% {
+    opacity: 0.8;
+    transform: scale(1.02);
+  }
+}
+
+@keyframes diyaFlicker3 {
+  0%, 100% {
+    opacity: 0.58;
+    transform: scale(1);
+  }
+  25% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
+  60% {
+    opacity: 0.62;
+    transform: scale(0.98);
+  }
+  80% {
+    opacity: 0.78;
+    transform: scale(1.02);
+  }
+}
+
+@keyframes lightRaysDrift1 {
+  0%, 100% {
+    opacity: 0.45;
+    transform: rotate(0deg) scale(1) translateX(0);
+  }
+  50% {
+    opacity: 0.72;
+    transform: rotate(1.5deg) scale(1.04) translateX(12px);
+  }
+}
+
+@keyframes lightRaysDrift2 {
+  0%, 100% {
+    opacity: 0.4;
+    transform: rotate(0deg) scale(1) translateX(0);
+  }
+  50% {
+    opacity: 0.68;
+    transform: rotate(-1.2deg) scale(1.03) translateX(-10px);
+  }
+}
+
+@keyframes lightLeakDrift {
+  0% {
+    opacity: 0.25;
+    transform: translate(-10%, -5%) scale(1);
+  }
+  35% {
+    opacity: 0.55;
+    transform: translate(15%, 8%) scale(1.08);
+  }
+  70% {
+    opacity: 0.3;
+    transform: translate(30%, -3%) scale(0.96);
+  }
+  100% {
+    opacity: 0.25;
+    transform: translate(-10%, -5%) scale(1);
+  }
+}
+
+@keyframes marbleFloorGlint {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scaleX(1) scaleY(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scaleX(1.05) scaleY(1.03);
+  }
+}
+
+@keyframes hazeFloat {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateY(-8px) scale(1.03);
+  }
+}
+
+.animate-chandelier-1 {
+  animation: chandelierGlow1 8.5s ease-in-out infinite;
+}
+
+.animate-chandelier-2 {
+  animation: chandelierGlow2 11.2s ease-in-out infinite;
+}
+
+.animate-chandelier-3 {
+  animation: chandelierGlow3 9.8s ease-in-out infinite;
+}
+
+.animate-diya-1 {
+  animation: diyaFlicker1 4.2s ease-in-out infinite;
+}
+
+.animate-diya-2 {
+  animation: diyaFlicker2 5.6s ease-in-out infinite;
+}
+
+.animate-diya-3 {
+  animation: diyaFlicker3 6.3s ease-in-out infinite;
+}
+
+.animate-light-rays-1 {
+  animation: lightRaysDrift1 24s ease-in-out infinite;
+}
+
+.animate-light-rays-2 {
+  animation: lightRaysDrift2 29s ease-in-out infinite;
+}
+
+.animate-light-leak {
+  animation: lightLeakDrift 36s ease-in-out infinite;
+}
+
+.animate-marble-reflection {
+  animation: marbleFloorGlint 14s ease-in-out infinite;
+}
+
+.animate-haze {
+  animation: hazeFloat 16s ease-in-out infinite;
+}
+
+/* Reduced Motion Safety */
+@media (prefers-reduced-motion: reduce) {
+  .animate-chandelier-1,
+  .animate-chandelier-2,
+  .animate-chandelier-3,
+  .animate-diya-1,
+  .animate-diya-2,
+  .animate-diya-3,
+  .animate-light-rays-1,
+  .animate-light-rays-2,
+  .animate-light-leak,
+  .animate-marble-reflection,
+  .animate-haze,
+  .animate-candle {
+    animation: none !important;
+    opacity: 0.5 !important;
+  }
+}
+
+/* Custom Scrollbar for tracklist */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.3);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.6);
+}

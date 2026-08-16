@@ -1,0 +1,6 @@
+{
+  "name": "महफ़िल",
+  "description": "A luxurious, cinematic Indian mehfil audio-visual experience set in a royal haveli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
